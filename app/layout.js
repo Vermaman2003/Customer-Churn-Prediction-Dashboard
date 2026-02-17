@@ -1,8 +1,8 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Next.js MongoDB Template',
-  description: 'A simple template with App Router, MongoDB, and shadcn/ui',
+  title: 'ChurnCast Analytics - Customer Churn Prediction',
+  description: 'AI-powered customer retention intelligence platform with real-time churn risk assessment',
 }
 
 export default function RootLayout({ children }) {
